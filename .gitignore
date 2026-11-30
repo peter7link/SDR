@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Upstream third-party source / archives (re-fetch if rebuilding mirisdr.dll)
+libmirisdr-6/
+libusb/
+libusb.7z
+
+# MSVC intermediate build artifacts (keep bin/mirisdr.dll, bin/libusb-1.0.dll, bin/mirisdr.lib)
+bin/*.obj
+bin/*.exp
+
+# Large IQ captures & local audio recordings
+airband_recordings/
+*.npy
+*.wav
